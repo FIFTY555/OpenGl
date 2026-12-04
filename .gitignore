@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+.vscode/
+
+# 构建中间产物
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.idb
+*.tlog
+*.lastbuildstate
+
+# 运行截图缓存
+shots/
+shotlog.txt
+*.bmp
+
+# 临时目录
+OpenGL_L.*/
